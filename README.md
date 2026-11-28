@@ -1,45 +1,58 @@
-# Hi, I'm Rafael Silva 👋
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0382361f-0c0e-49de-925e-5c23a616fac9" alt="BugWarden Banner" width="100%" />
+</p>
 
-**QA Analyst | Test Automation | Software Development**
+<h1 align="center">BugWarden</h1>
 
-Focused on software quality, test automation, and building reliable workflows. I combine analytical problem-solving with hands-on testing and development to help teams ship better software.
+<p align="center">
+  <em>"Finding bugs before users do."</em><br/>
+  <strong>QA • Test Automation • Software Development</strong>
+</p>
 
 ---
 
-### 🔍 What I'm Working On
-- 🧪 **Quality Assurance:** Test planning, bug reporting, BDD/Gherkin scenarios, and exploratory testing.
-- 🤖 **Test Automation & CI/CD:** End-to-end (E2E) and API testing integrated with GitHub Actions.
-- 💻 **Software Development:** Building practical projects, REST APIs, and workflow automations.
+### 🔍 About Me
+Naturally curious about how software works, and even more curious about how it breaks. Focused on **Quality Assurance (QA)**, test automation, and building practical workflows, turning study into real-world projects.
+
+- 🧪 **QA & Testing:** Manual and exploratory testing, test planning, BDD/Gherkin scenarios, and structured bug reporting.
+- 🤖 **Automation & CI/CD:** Hands-on projects with E2E testing, API testing, and GitHub Actions pipelines.
+- 🛠️ **Dev & Workflows:** Building practical dev projects, working with databases, and creating automations with n8n.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Testing & QA**
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![TestRail](https://img.shields.io/badge/TestRail-65C179?style=for-the-badge&logo=testrail&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,py,postman,cypress,githubactions,supabase,git,vscode&theme=dark" />
+  </a>
+</p>
 
-**Languages, Automation & Databases**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rsnsxpro&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsnsxpro&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/TestRail-65C179?style=flat-square&logo=testrail&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
 </p>
 
 ---
 
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/rafael-silva-961086220/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rsnsxpro@gmail.com)
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rsnsxpro&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsnsxpro&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+</p>
+
+---
+
+### 📫 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafael-silva-961086220/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:rsnsxpro@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
